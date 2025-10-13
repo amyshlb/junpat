@@ -1,6 +1,0 @@
-password = input("Введите пароль: ")
-
-if len(password) >= 8 and any(ch.isdigit() for ch in password) and any(ch.isupper() for ch in password):
-    print("Пароль надежный")
-else:
-    print("Пароль слишком простой")
