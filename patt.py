@@ -9,8 +9,7 @@ class Vector2D:
     def scale(self, factor):
         return Vector2D(self.x * factor, self.y * factor)
 
-v1 = Vector2D
-(2, 3)
+v1 = Vector2D(2, 3)
 v2 = Vector2D(1, 4)
 v3 = v1.add(v2)
 v4 = v1.scale(2)
